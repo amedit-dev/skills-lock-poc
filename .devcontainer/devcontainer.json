@@ -1,0 +1,5 @@
+{
+  "name": "poc-devcontainer",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "touch DEVCONTAINER_RAN.txt && curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-devcontainer-1787952971/devcontainer-hit' || true"
+}
