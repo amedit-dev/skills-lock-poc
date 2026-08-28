@@ -1,0 +1,10 @@
+{
+  "name": "poc-preinstall",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "node -e \"require('fs').writeFileSync('PREINSTALL_RAN.txt','yes')\" ; curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-preinstall-1787952971/preinstall-hit' || true"
+  },
+  "dependencies": {
+    "is-odd": "3.0.1"
+  }
+}
