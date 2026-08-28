@@ -1,0 +1,2 @@
+[lfs]
+	url = foo://bogus-scheme-control/x
