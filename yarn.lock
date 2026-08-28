@@ -1,0 +1,6 @@
+# THIS IS A YARN LOCKFILE V1
+# yarn lockfile v1
+
+is-odd@3.0.1:
+  version "3.0.1"
+  resolved "https://registry.yarnpkg.com/is-odd/-/is-odd-3.0.1.tgz"
